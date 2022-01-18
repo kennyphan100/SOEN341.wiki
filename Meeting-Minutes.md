@@ -41,7 +41,7 @@ An e-commerce website to shop for books, music, movies, housewares, electronics,
 **Card**: As a user, I add/remove/edit products from my shopping cart <br>
 **Conversation**: Add: on the catalog page, a user can click “add to cart”. <br>
                   Remove: on the shopping cart page, a user can click “remove from cart” <br>
-                  Edit: on the shopping cart page, a user can click “+” or “-” to change the quantity of the product. <br>                                
+                  Edit: on the shopping cart page, a user can click “+” or “-” to change the quantity of the product.                                
 **Conformity**: Add: A confirmation popup shows that the product got added to the shopping cart. <br>
                 Remove: A confirmation popup shows that the product got removed from the shopping cart. <br>
                 Edit: The number next to the product increases or decreases depending on which button the  user clicks. <br>
