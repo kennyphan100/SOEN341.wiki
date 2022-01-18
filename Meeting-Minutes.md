@@ -14,12 +14,12 @@ Implement a simplified version of Amazon.
 An e-commerce website to shop for books, music, movies, housewares, electronics, toys, and many other goods.
 
 ## Core Features:
-1 - Browse the catalog
-2 - Shopping cart
-3 - Checkout
+1. Browse the catalog
+2. Shopping cart
+3. Checkout
 
 ## User stories:
-### Browse the catalog
+### 1. Browse the catalog
 
 Card: As a user, I want to choose a category of product (ie. books, movies etc).
 Conversation: The user chooses a category on the sidebar by clicking on an option.
@@ -32,7 +32,7 @@ Conformity: The user will be able to see the listed products in the order they c
 Implementation: SELECT * FROM product ORDER BY (price/ratings) DESC/ASC;
 
 
-### Checkout items
+### 2. Checkout items
 
 Card: As a user, I can checkout
 Conversation: The user confirms his/her order details, payment methods.
@@ -45,12 +45,12 @@ Conformity: The user will see their updated payment methods and/or shipping addr
 Implementation: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
 
 
-### Shopping Cart
+### 3. Shopping Cart
 	
 Card: As a user, I can view my shopping cart
 Conversation: The user clicks the shopping cart button.
 Conformity: The user is brought to a page that shows what is currently sitting in their shopping cart.
-Implementation: SELECT * FROM soppingcart WHERE user.id = current account
+Implementation: SELECT * FROM shoppingcart WHERE user.id = current account
 
 Card: As a user, I add/remove/edit products from my shopping cart
 Conversation: Add: on the catalog page, a user can click “add to cart”.
