@@ -59,7 +59,7 @@ Conversation: Add: on the catalog page, a user can click “add to cart”. <br>
 Conformity: Add: A confirmation popup shows that the product got added to the shopping cart. <br>
             Remove: A confirmation popup shows that the product got removed from the shopping cart. <br>
             Edit: The number next to the product increases or decreases depending on which button the  user clicks. <br>
-Implementation: Add: INSERT INTO shoppingCart VALUES product.id, . . .; <br>
+Implementation: Add: INSERT INTO shoppingCart VALUES product.id, . . .;
                 Remove: DELETE FROM shoppingCart WHERE selectedProduct.id = product.id; <br>
                 Edit: UPDATE shoppingCart SET quantity=”. . . ” WHERE user.id = current account; <br>
 
