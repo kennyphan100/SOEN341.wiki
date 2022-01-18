@@ -21,9 +21,9 @@ An e-commerce website to shop for books, music, movies, housewares, electronics,
 ## User stories:
 ### 1. Browse the catalog
 
-Card: As a user, I want to choose a category of product (ie. books, movies etc)
-Conversation: The user chooses a category on the sidebar by clicking on an option
-Conformity: The user will be able to search for products belonging to the selected category
+Card: As a user, I want to choose a category of product (ie. books, movies etc) <br>
+Conversation: The user chooses a category on the sidebar by clicking on an option <br>
+Conformity: The user will be able to search for products belonging to the selected category <br>
 Implementation: SELECT * FROM product WHERE userSelectedCategory = “category” ;
 
 Card: As a user, I want to order the products to an order of my choosing. (price low-high, ratings)
