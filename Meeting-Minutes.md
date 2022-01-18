@@ -1,0 +1,66 @@
+Welcome to the SOEN341 wiki!
+
+# Meeting #1 January 18, 2022 - 2:30 pm
+Meeting's discussion:
+* Objective
+* Description
+* Core features (3)
+* High-level and sub user stories of core features
+
+## Objective: 
+Implement a simplified version of Amazon.
+
+## Description: 
+An e-commerce website to shop for books, music, movies, housewares, electronics, toys, and many other goods.
+
+## Core Features:
+1 - Browse the catalog
+2 - Shopping cart
+3 - Checkout
+
+## User stories:
+### Browse the catalog
+
+Card: As a user, I want to choose a category of product (ie. books, movies etc).
+Conversation: The user chooses a category on the sidebar by clicking on an option.
+Conformity: The user will be able to search for products belonging to the selected category.
+Implementation: SELECT * FROM product WHERE userSelectedCategory = “category” ;
+
+Card: As a user, I want to order the products to an order of my choosing. (price low-high, ratings)
+Conversation: The user picks an ordering from a dropdown.
+Conformity: The user will be able to see the listed products in the order they chose.
+Implementation: SELECT * FROM product ORDER BY (price/ratings) DESC/ASC;
+
+
+### Checkout items
+
+Card: As a user, I can checkout
+Conversation: The user confirms his/her order details, payment methods.
+Conformity: The user will be given an order number with a receipt.
+Implementation: INSERT INTO orders VALUES (order id, productName, price, etc)
+
+Card: As a user, I edit payment/shipping information
+Conversation: The user may want to change his/her payment method and/or shipping address. The user    can click a button that directs them to a form to update their info.
+Conformity: The user will see their updated payment methods and/or shipping address.
+Implementation: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
+
+
+### Shopping Cart
+	
+Card: As a user, I can view my shopping cart
+Conversation: The user clicks the shopping cart button.
+Conformity: The user is brought to a page that shows what is currently sitting in their shopping cart.
+Implementation: SELECT * FROM soppingcart WHERE user.id = current account
+
+Card: As a user, I add/remove/edit products from my shopping cart
+Conversation: Add: on the catalog page, a user can click “add to cart”.
+              Remove: on the shopping cart page, a user can click “remove from cart”
+              Edit: on the shopping cart page, a user can click “+” or “-” to change the quantity of the product.                                 
+Conformity: Add: A confirmation popup shows that the product got added to the shopping cart.
+            Remove: A confirmation popup shows that the product got removed from the shopping cart.
+            Edit: The number next to the product increases or decreases depending on which button the  user clicks.
+Implementation: Add: INSERT INTO shoppingCart VALUES product.id, . . .;
+                Remove: DELETE FROM shoppingCart WHERE selectedProduct.id = product.id;
+                Edit: UPDATE shoppingCart SET quantity=”. . . ” WHERE user.id = current account;
+
+
