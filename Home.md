@@ -1,7 +1,13 @@
-Welcome to the SOEN341 wiki!
+# Welcome to the SOEN341 wiki!
 
-Git Standards:
+## Git Standards:
 * Branch name will be the issue name
   * Example: git checkout -b 1
 * Commit message: git commit -m "#*issue_number* *message*"
   * Example: git commit -m "#1 Add name to readme file"
+
+## Don't Forget To:
+* Write meaningful commit messages
+* Reference pull request to issue report
+* Leave review on pull requests when you finish code reviewing them
+
