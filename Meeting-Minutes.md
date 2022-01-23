@@ -1,6 +1,6 @@
 Welcome to the SOEN341 wiki!
 
-# Meeting #1 January 18, 2022 - 2:30 pm
+# Meeting #1 January 18, 2022 - 2:30 pm (60 minutes)
 Meeting's discussion:
 * Objective
 * Description
@@ -62,5 +62,7 @@ An e-commerce website to shop for books, music, movies, housewares, electronics,
 **Implementation**: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
 
 
-
-
+# Meeting #2 January 23, 2022 - 2:00 pm (30 minutes)
+Meeting's discussion:
+* Coding & Git standards
+* Epic user stories, user stories, and tasks
