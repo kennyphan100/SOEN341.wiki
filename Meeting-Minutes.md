@@ -13,7 +13,7 @@ Meeting's discussion:
 * High-level and sub user stories of core features
 
 
-# Meeting #2 January 23, 2022 - 2:00 pm (30 minutes)
+# Meeting #2 January 23, 2022 - 2:00 pm (45 minutes)
 
 In this meeting, we discussed the different epics, user stories, and tasks that should be created as issues for this project.
 We also talked about the Git conventions and some important information regarding pull requests (this is documented on the Home wiki page).
