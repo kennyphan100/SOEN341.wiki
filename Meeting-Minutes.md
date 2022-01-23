@@ -1,6 +1,7 @@
 Welcome to the SOEN341 wiki!
 
-# Meeting #1 January 18, 2022 - 2:30 pm (60 minutes)
+# Meeting #1 January 18, 2022 - 2:30 pm
+Meeting's length: 60 minutes
 
 In this meeting, we discussed the project's objective, description, core features, technologies and user-stories.
 The user stories are documented are the "User stories" wiki page.
@@ -13,7 +14,8 @@ Meeting's discussion:
 * High-level and sub user stories of core features
 
 
-# Meeting #2 January 23, 2022 - 2:00 pm (45 minutes)
+# Meeting #2 January 23, 2022 - 2:00 pm
+Meeting's length: 45 minutes
 
 In this meeting, we discussed the different epics, user stories, and tasks that should be created as issues for this project.
 We also talked about the Git conventions and some important information regarding pull requests (this is documented on the Home wiki page).
