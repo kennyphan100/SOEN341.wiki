@@ -13,6 +13,8 @@ Meeting's discussion:
 * Technologies
 * High-level and sub user stories of core features
 
+https://docs.google.com/document/d/1PbrncBhJ3Bkglrjpttyr3-kkD-sjKYKoNCEOuFTs0WU/edit
+
 
 # Meeting #2 January 23, 2022 - 2:00 pm
 Meeting's length: 45 minutes
