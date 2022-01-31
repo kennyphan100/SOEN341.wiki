@@ -7,6 +7,7 @@
   * Example: git commit -m "#1 Add name to readme file"
 
 ## Don't Forget To:
+* CREATE A NEW BRANCH FOR EACH NEW TASK/FEATURE (DON'T EVER WORK ON MAIN BRANCH)
 * Write meaningful commit messages
 * Reference pull request to issue report
 * Leave review on pull requests when you finish code reviewing them
