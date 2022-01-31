@@ -17,8 +17,9 @@
 1. git checkout main
 2. git pull origin main
 3. git checkout -b [issue number]  (Don't include the brackets)
-4. make new changes to code...
+4. Make new changes to code...
 5. git add .
 6. git commit -m "#[issue number] [meaningful message]" (Don't include the brackets)
 7. git push origin [branch name/issue number]  (Don't include the brackets)
+8. Create pull request on GitHub and assign it to someone
 
