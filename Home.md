@@ -13,3 +13,12 @@
 * Reference pull request to issue report
 * Leave review on pull requests when you finish code reviewing them
 
+## Steps to follow every time you work on the project:
+- git checkout main
+- git pull origin main
+- git checkout -b "issue number"
+- <make new changes to code...>
+- git add .
+- git commit -m "#<issue number> <meaningful message>"
+- git push origin <branch name/issue number>
+
