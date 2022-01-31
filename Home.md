@@ -19,6 +19,6 @@
 3. git checkout -b "issue number"
 4. make new changes to code...
 5. git add .
-6. git commit -m "#<issue number> <meaningful message>"
-7. git push origin <branch name/issue number>
+6. git commit -m "#[issue number] [meaningful message]" (Don't add the brackets)
+7. git push origin [branch name/issue number]
 
