@@ -8,6 +8,7 @@
   * Example: git commit -m "#1 Add name to readme file"
 
 ## Don't Forget To:
+* PULL NEW CHANGES FROM REMOTE REPO EVERYTIME YOU WORK ON PROJECT: "git pull origin main"
 * Write meaningful commit messages
 * Reference pull request to issue report
 * Leave review on pull requests when you finish code reviewing them
