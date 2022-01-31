@@ -14,11 +14,11 @@
 * Leave review on pull requests when you finish code reviewing them
 
 ## Steps to follow every time you work on the project:
-- git checkout main
-- git pull origin main
-- git checkout -b "issue number"
-- <make new changes to code...>
-- git add .
-- git commit -m "#<issue number> <meaningful message>"
-- git push origin <branch name/issue number>
+1. git checkout main
+2. git pull origin main
+3. git checkout -b "issue number"
+4. make new changes to code...
+5. git add .
+6. git commit -m "#<issue number> <meaningful message>"
+7. git push origin <branch name/issue number>
 
