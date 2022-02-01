@@ -4,7 +4,7 @@
 * CREATE A NEW BRANCH FOR EACH NEW TASK/FEATURE (DON'T EVER WORK ON MAIN BRANCH)
 * Branch name will be the issue report number
   * Example: git checkout -b 1
-* Commit message: git commit -m "#*issue_number* *message*"
+* Commit message: git commit -m "#[issue_number] [message]"
   * Example: git commit -m "#1 Add name to readme file"
 
 ## Don't Forget To:
