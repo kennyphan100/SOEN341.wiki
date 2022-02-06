@@ -13,7 +13,7 @@
 * Reference pull request to issue report
 * Leave review on pull requests when you finish code reviewing them
 
-## Steps to follow every time you work on the project:
+## Procedure to follow every time you work on the project:
 1. git checkout main
 2. git pull origin main
 3. git checkout -b [issue number]  (Don't include the brackets)
