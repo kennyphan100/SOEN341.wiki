@@ -27,3 +27,13 @@ Meeting's discussion:
 * Coding & Git standards
 
 https://docs.google.com/document/d/1We350B_TRj_mZmT9e-yB5oZ8ECd0Y1negKi_GkWS0hs/edit
+
+# Meeting #3 February 3, 2022 - 2:00 pm
+Meeting's length: 15 minutes
+
+In this meeting, we setup the Laravel project and database connection in our local environment/machine.
+
+# Meeting #4 February 6, 2022 - 9:00 pm
+Meeting's length: 45 minutes
+
+In this meeting, we discussed the allocation of tasks, the home page, the GitHub procedure, the database connection, and the page layouts.
