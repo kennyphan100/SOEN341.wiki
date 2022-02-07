@@ -28,7 +28,7 @@ Meeting's discussion:
 
 https://docs.google.com/document/d/1We350B_TRj_mZmT9e-yB5oZ8ECd0Y1negKi_GkWS0hs/edit
 
-# Meeting #3 February 3, 2022 - 2:00 pm
+# Meeting #3 February 1, 2022 - 2:00 pm
 Meeting's length: 15 minutes
 
 In this meeting, we setup the Laravel project and database connection in our local environment/machine.
