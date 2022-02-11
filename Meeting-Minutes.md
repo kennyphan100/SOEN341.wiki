@@ -32,8 +32,16 @@ https://docs.google.com/document/d/1We350B_TRj_mZmT9e-yB5oZ8ECd0Y1negKi_GkWS0hs/
 Meeting's length: 15 minutes
 
 In this meeting, we setup the Laravel project and database connection in our local environment/machine.
+The Laravel project was installed via Composer and it was pushed to the remote repo where everyone has access to it.
+For the database, MySQL is being used. It is deployed to Heroku where it can be accessed by all collaborators on phpMyAdmin.
 
 # Meeting #4 February 6, 2022 - 9:00 pm
 Meeting's length: 45 minutes
 
 In this meeting, we discussed the allocation of tasks, the home page, the GitHub procedure, the database connection, and the page layouts.
+- Kenny: create the user interface for the home page and work on the functionality for shopping cart
+- Joseph: style user interface for the login and registration pages 
+- Steven: implement the user interface and functionality for the checkout page
+- Kevin: work on the functionality of the login and registration pages & create a contact page
+- Karim: create the categories page user interface for clients to browse through available items
+- Thamina: 
