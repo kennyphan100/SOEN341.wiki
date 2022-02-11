@@ -44,4 +44,4 @@ In this meeting, we discussed the allocation of tasks, the home page, the GitHub
 - Kenny: create the user interface for the home page and work on the functionality for shopping cart
 - Kevin: work on the functionality of the login and registration pages & create a contact page
 - Steven: implement the user interface and functionality for the checkout page
-- Thamina: 
+- Thamina: create the user interface page for an individual product
