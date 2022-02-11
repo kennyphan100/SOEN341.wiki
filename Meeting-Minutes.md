@@ -32,8 +32,8 @@ https://docs.google.com/document/d/1We350B_TRj_mZmT9e-yB5oZ8ECd0Y1negKi_GkWS0hs/
 Meeting's length: 15 minutes
 
 In this meeting, we setup the Laravel project and database connection in our local environment/machine.
-The Laravel project was installed via Composer and it was pushed to the remote repo where everyone has access to it.
-For the database, MySQL is being used. It is deployed to Heroku where it can be accessed by all collaborators on phpMyAdmin.
+* The Laravel project was installed via Composer and it was pushed to the remote repo where everyone has access to it.
+* For the database, MySQL is being used. It is deployed to Heroku where it can be accessed by all collaborators on phpMyAdmin.
 
 # Meeting #4 February 6, 2022 - 9:00 pm
 Meeting's length: 45 minutes
