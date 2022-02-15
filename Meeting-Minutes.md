@@ -49,7 +49,7 @@ In this meeting, we discussed the allocation of tasks, the home page, the GitHub
 # Meeting #5 February 13, 2022 - 2:00 pm
 Meeting's length: 60 minutes
 
-In this meeting, we helped solve the issues that everyone had. We also discussed the database design for the several tables.
+Help solve the issues and problems that everyone had. We also discussed the database design for the several tables.
 - Joseph: build the user interface for the shopping cart, registration, and login pages
 - Karim: design the user interface for the categories page and add products to the database
 - Kenny: create the functionality to add items to shopping cart & create UI for products page
