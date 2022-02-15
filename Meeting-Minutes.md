@@ -45,3 +45,13 @@ In this meeting, we discussed the allocation of tasks, the home page, the GitHub
 - Kevin: work on the functionality of the login and registration pages & create a contact page
 - Steven: implement the user interface and functionality for the checkout page
 - Thamina: create the user interface page for an individual product
+
+# Meeting #5 February 13, 2022 - 2:00 pm
+Meeting's length: 60 minutes
+
+In this meeting, we helped solve the issues that everyone had. We also discussed the database design for the several tables.
+- Joseph: build the user interface for the shopping cart, registration, and login pages
+- Karim: design the user interface for the categories page and add products to the database
+- Kenny: create the functionality to add items to shopping cart & create UI for products page
+- Kevin: implement the functionality to display all products for each category 
+- Steven: build the UI and functionality for the checkout base
