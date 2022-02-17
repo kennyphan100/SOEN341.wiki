@@ -55,3 +55,4 @@ Help solve the issues and problems that everyone had. We also discussed the data
 - Kenny: create the functionality to add items to shopping cart & create UI for products page
 - Kevin: implement the functionality to display all products for each category 
 - Steven: build the UI and functionality for the checkout base
+- Thamina: create UI and functionality to order products by price and ratings
