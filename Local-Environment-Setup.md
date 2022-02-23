@@ -1,6 +1,4 @@
-# Local Environment Setup
-
-To setup the project on your local environment, complete the following steps in order:
+### To setup the project on your local environment, complete the following steps in order:
 
 1. Clone this repository into your machine, and open an IDE with the SOEN341 project folder
 2. Open the terminal, and run the following command to pull new changes: git pull origin main
