@@ -10,5 +10,5 @@ The output is a list of products related to the input keyword.
 Story Point(s): 8 <br>
 Priority: Low <br>
 Risk: Medium <br>
-As a user I want to contact the company to ask questions or to submit a complaint.
+As a user I want to contact the company to ask questions or to submit a complaint. <br>
 The visual is a form where the user can submit their name, email (or phone), message, etc.
