@@ -1,5 +1,5 @@
-1. Search Bar
-Story Point(s): 8
+1. Search Bar <br>
+Story Point(s): 8 <br>
 Priority: Medium
 Risk: Medium
 As a user I want to search for an item using the provided search bar.
