@@ -11,3 +11,4 @@ Story Point(s): 8 <br>
 Priority: Low <br>
 Risk: Medium <br>
 As a user I want to contact the company to ask questions or to submit a complaint.
+The visual is a form where the user can submit their name, email (or phone), message, etc.
