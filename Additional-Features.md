@@ -1,3 +1,5 @@
+These additional features are to be done for sprint 4.
+
 ## 1. Search Bar <br>
 Story Point(s): 8 <br>
 Priority: Medium <br>
