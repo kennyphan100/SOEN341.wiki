@@ -56,3 +56,19 @@ Help solve the issues and problems that everyone had. We also discussed the data
 - Kevin: implement the functionality to display all products for each category 
 - Steven: build the UI and functionality for the checkout base
 - Thamina: create UI and functionality to order products by price and ratings
+
+# Meeting #6 February 18, 2022 - 12:00 pm
+Meeting's length: 15 minutes
+
+In this meeting, we reviewed the completed core features. So far, we fully finished implementing the checkout user interface and functionality. The "browse items" feature is mostly done, but is missing the admin part where an admin can modify products and categories. As for the checkout feature, the user interface is mostly done and the functionality (back-end) needs some refactoring.
+
+# Meeting #7 March 06, 2022 - 2:00pm
+Meeting's length: 15 minutes
+
+In this meeting, we distributed the remaining tasks for Sprint 3.
+- Joseph: implement the user interface and functionality to display all orders and the option to cancel an order
+- Karim: design the user interface for the admin page where they can modify products and categories
+- Kenny: work on fixing bugs and maintaining the overall website
+- Kevin: finish implementing the user interface and functionality for checkout page 
+- Steven: finish implementing the UI and functionality for checkout page
+- Thamina: implement the profile page and admin page where an admin can modify products and categories
