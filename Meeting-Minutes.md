@@ -50,6 +50,7 @@ In this meeting, we discussed the allocation of tasks, the home page, the GitHub
 Meeting's length: 60 minutes
 
 Help solve the issues and problems that everyone had. We also discussed the database design for the several tables.
+We also distributed the tasks amongst everyone:
 - Joseph: build the user interface for the shopping cart, registration, and login pages
 - Karim: design the user interface for the categories page and add products to the database
 - Kenny: create the functionality to add items to shopping cart & create UI for products page
