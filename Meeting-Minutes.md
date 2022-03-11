@@ -60,7 +60,8 @@ Help solve the issues and problems that everyone had. We also discussed the data
 # Meeting #6 February 18, 2022 - 12:00 pm
 Meeting's length: 15 minutes
 
-In this meeting, we reviewed the completed core features. So far, we fully finished implementing the checkout user interface and functionality. The "browse items" feature is mostly done, but is missing the admin part where an admin can modify products and categories. As for the checkout feature, the user interface is mostly done and the functionality (back-end) needs some refactoring.
+In this meeting, we reviewed the completed core features. So far, we fully finished implementing the checkout user interface and functionality. The "browse items" feature is mostly done, but is missing the admin part where an admin can modify products and categories. As for the checkout feature, the user interface is mostly done and the functionality (back-end) needs some refactoring. <br>
+We also discussed the additional feature to be implemented for sprint 4: search-bar
 
 # Meeting #7 March 06, 2022 - 2:00pm
 Meeting's length: 15 minutes
