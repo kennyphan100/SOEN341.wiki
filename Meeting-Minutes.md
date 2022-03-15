@@ -74,3 +74,8 @@ In this meeting, we distributed the remaining tasks for Sprint 3.
 - Kevin: finish implementing the user interface and functionality for checkout page 
 - Steven: finish implementing the UI and functionality for checkout page
 - Thamina: implement the profile page and admin page where an admin can modify products and categories
+
+# Meeting #8 March 12, 2022 - 1:00pm
+Meeting's length: 20 minutes
+
+In this meeting, we discussed the implementation of the block diagram (see Architecture Diagram under the wiki page), and the acceptance testing for every user stories, as well as the final missing details and implementation for the core features.
