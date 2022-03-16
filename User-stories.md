@@ -36,7 +36,7 @@
                     Remove: DELETE FROM shoppingCart WHERE selectedProduct.id = product.id; <br>
                     Edit: UPDATE shoppingCart SET quantity=”. . . ” WHERE user.id = current account; <br>
 
-**Acceptance Testing**
+**Acceptance Testing** <br>
 5. On the products page, there is a button "Add to cart" <br>
 6. Once the button is pressed, the item is added to the shopping cart <br>
 7. To view the shopping cart, there is a "Cart" button located on the nav bar <br>
@@ -55,7 +55,7 @@
 **Conformity**: The user will see their updated payment methods and/or shipping address. <br>
 **Implementation**: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
 
-**Acceptance Testing**
+**Acceptance Testing** <br>
 10. On the shopping cart page, there is a "Proceed to Checkout" button <br>
 11. Once pressed, the user is redirected to the checkout form where they enter address and payment information <br>
 12. When all info is entered, the user clicks on the "Checkout" button <br>
