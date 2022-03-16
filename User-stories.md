@@ -37,10 +37,10 @@
                     Edit: UPDATE shoppingCart SET quantity=”. . . ” WHERE user.id = current account; <br>
 
 **Acceptance Testing**
-5. On the products page, there is a button "Add to cart"
-6. Once the button is pressed, the item is added to the shopping cart
-7. To view the shopping cart, there is a "Cart" button located on the nav bar
-8. Inside this cart page, all items added to the cart is displayed
+5. On the products page, there is a button "Add to cart" <br>
+6. Once the button is pressed, the item is added to the shopping cart <br>
+7. To view the shopping cart, there is a "Cart" button located on the nav bar <br>
+8. Inside this cart page, all items added to the cart is displayed <br>
 9. In this page, the quantity of the item can be changed
 
 ### 3. Checkout items
@@ -56,7 +56,7 @@
 **Implementation**: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
 
 **Acceptance Testing**
-10. On the shopping cart page, there is a "Proceed to Checkout" button
-11. Once pressed, the user is redirected to the checkout form where they enter address and payment information
-12. When all info is entered, the user clicks on the "Checkout" button
+10. On the shopping cart page, there is a "Proceed to Checkout" button <br>
+11. Once pressed, the user is redirected to the checkout form where they enter address and payment information <br>
+12. When all info is entered, the user clicks on the "Checkout" button <br>
 13. A confirmation message is displayed to the user about the successful order.
