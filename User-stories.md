@@ -11,6 +11,13 @@
 **Conformity**: The user will be able to see the listed products in the order they chose. <br>
 **Implementation**: SELECT * FROM product ORDER BY (price/ratings) DESC/ASC;
 
+**Acceptance Testing**
+1. A user clicks on the "Categories" button located on the nav bar
+2. A list of categories is displayed where a user can select one
+3. When a category is clicked, the user gets redirected to the products page where all products of that category is shown
+4. On that page, the user can click on an individual product which will lead them to the individual product page
+
+
 ### 2. Shopping Cart
 	
 **Card**: As a user, I can view my shopping cart <br>
@@ -29,6 +36,13 @@
                     Remove: DELETE FROM shoppingCart WHERE selectedProduct.id = product.id; <br>
                     Edit: UPDATE shoppingCart SET quantity=”. . . ” WHERE user.id = current account; <br>
 
+**Acceptance Testing**
+5. On the products page, there is a button "Add to cart"
+6. Once the button is pressed, the item is added to the shopping cart
+7. To view the shopping cart, there is a "Cart" button located on the nav bar
+8. Inside this cart page, all items added to the cart is displayed
+9. In this page, the quantity of the item can be changed
+
 ### 3. Checkout items
 
 **Card**: As a user, I can checkout. <br>
@@ -40,3 +54,9 @@
 **Conversation**: The user may want to change his/her payment method and/or shipping address. The user can click a button that directs them to a form to update their info. <br>
 **Conformity**: The user will see their updated payment methods and/or shipping address. <br>
 **Implementation**: UPDATE account SET paymentMethod = newPamentMethod, shippingAddress = newShippingAddress WHERE account.id = current account.
+
+**Acceptance Testing**
+10. On the shopping cart page, there is a "Proceed to Checkout" button
+11. Once pressed, the user is redirected to the checkout form where they enter address and payment information
+12. When all info is entered, the user clicks on the "Checkout" button
+13. A confirmation message is displayed to the user about the successful order.
