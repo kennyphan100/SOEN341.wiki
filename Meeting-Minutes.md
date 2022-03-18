@@ -59,7 +59,7 @@ We also distributed the tasks amongst everyone:
 - Thamina: create UI and functionality to order products by price and ratings
 
 # Meeting #6 February 18, 2022 - 12:00 pm
-Meeting's length: 20 minutes
+Meeting's length: 30 minutes
 
 In this meeting, we reviewed the completed core features. So far, we fully finished implementing the checkout user interface and functionality. The "browse items" feature is mostly done, but is missing the admin part where an admin can modify products and categories. As for the checkout feature, the user interface is mostly done and the functionality (back-end) needs some refactoring. <br>
 We also discussed the additional feature to be implemented for sprint 4: search-bar
@@ -76,6 +76,6 @@ In this meeting, we distributed the remaining tasks for Sprint 3.
 - Thamina: implement the profile page and admin page where an admin can modify products and categories
 
 # Meeting #8 March 12, 2022 - 1:00pm
-Meeting's length: 20 minutes
+Meeting's length: 30 minutes
 
 In this meeting, we discussed the implementation of the block diagram (see Architecture Diagram under the wiki page), and the acceptance testing for every user stories (see the comment for the user stories), as well as the final missing details and implementation of the three core features. By the end of sprint 3, all the core features should be fully functional and complete.
