@@ -6,6 +6,7 @@
   * Example: git checkout -b 1
 * Commit message: git commit -m "#[issue_number] [message]"
   * Example: git commit -m "#1 Add name to readme file"
+* Follow PSR-2 Basic Coding Standard: https://www.php-fig.org/psr/psr-2/
 
 ## Don't Forget To:
 * PULL NEW CHANGES FROM REMOTE REPO EVERYTIME YOU WORK ON PROJECT: "git pull origin main"
