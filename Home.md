@@ -13,6 +13,7 @@
 * Write meaningful commit messages
 * Reference pull request to issue report
 * Leave review on pull requests when you finish code reviewing them
+* Before merging pull requests, make sure there is a at least one reviewer
 
 ## Procedure to follow every time you work on the project:
 1. git checkout main
