@@ -83,7 +83,7 @@ In this meeting, we discussed the implementation of the block diagram (see Archi
 # Meeting #9 March 25, 2022 - 3:00pm
 Meeting's length: 15 minutes
 
-In this meeting, we discussed the final missing features and functionalities for the website. Amongst these, the important additional functionality to implement is the search-bar for users to search for an item.
+In this meeting, we discussed the final missing features and functionalities of the website for Sprint 4. Amongst these, the important additional functionality to implement is the search-bar for users to search for an item.
 
 # Meeting #10 April 8, 2022 - 7:00pm
 Meeting's length: 75 minutes
