@@ -80,8 +80,8 @@ Meeting's length: 30 minutes
 
 In this meeting, we discussed the implementation of the block diagram (see Architecture Diagram under the wiki page), and the acceptance testing for every user stories (see the comment for the user stories), as well as the final missing details and implementation of the three core features. By the end of sprint 3, all the core features should be fully functional and complete.
 
-# Meeting #9 March 25, 2022 - 1:00pm
-Meeting's length: 30 minutes
+# Meeting #9 March 25, 2022 - 3:00pm
+Meeting's length: 15 minutes
 
 In this meeting, we discussed the final missing features and functionalities for the website. Amongst these, the important additional functionality to implement is the search-bar for users to search for an item.
 
